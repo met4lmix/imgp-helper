@@ -1,0 +1,5 @@
+llama.cpp b11913 (commit 7aca0d2, 2026-10-26) from https://github.com/ggml-org/llama.cpp
++ patches/unlimited-ocr2.patch from https://huggingface.co/RX5950XT/Unlimited-OCR-2-GGUF (llama.cpp-patch/, MIT)
+  sha256 f2c337b512b9e4aec99750f857ce2b0766d702126d8d3702ac032fde0e583f41
+llama.cpp/ = that tag with the patch applied, without models/ docs/ tests/ benches/ media/ examples/ pocs/ ci/
+  .github/ .devops/ scripts/ skills/ requirements/ and the Python (conversion/, gguf-py/, *.py): not needed to build

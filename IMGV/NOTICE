@@ -1,0 +1,14 @@
+IMGV
+Copyright (C) 2026 BoringApp.org
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License as published by the Free Software Foundation, version 3 only.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License in LICENSE for more details.
+
+If you give anyone a copy of IMGV, changed or not, or let people use a changed copy over a network,
+you must also give them its complete source code under this same licence and keep this notice.
+
+The libraries IMGV builds with (listed in Cargo.lock) keep their own licences.

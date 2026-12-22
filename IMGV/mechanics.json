@@ -1,0 +1,218 @@
+{
+    "version":  1,
+    "values":  [
+                   {
+                       "name":  "zoom steps",
+                       "group":  "zoom",
+                       "value":  "10,25,50,75,100,200,300,400,500,600,700,800",
+                       "unit":  "%",
+                       "source":  "Lightbox.dll 0x180003130 / data 0x18068bce0"
+                   },
+                   {
+                       "name":  "zoom minimum",
+                       "group":  "zoom",
+                       "value":  1,
+                       "unit":  "%",
+                       "source":  "Lightbox.dll 0x1801b46d9"
+                   },
+                   {
+                       "name":  "zoom maximum",
+                       "group":  "zoom",
+                       "value":  800,
+                       "unit":  "% (or fit when larger)",
+                       "source":  "Lightbox.dll 0x1801b46d9, 800.0 at 0x18068bc18"
+                   },
+                   {
+                       "name":  "zoom percent per factor",
+                       "group":  "zoom",
+                       "value":  100,
+                       "unit":  "percent at actual size",
+                       "source":  "Lightbox.dll 0x1801b4f30"
+                   },
+                   {
+                       "name":  "wheel zoom step",
+                       "group":  "zoom",
+                       "value":  1.15,
+                       "unit":  "x per notch",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "default mouse wheel",
+                       "group":  "controls",
+                       "value":  "zoom",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "small pictures open at",
+                       "group":  "zoom",
+                       "value":  "actual size",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "slideshow time per picture",
+                       "group":  "slideshow",
+                       "value":  4000,
+                       "unit":  "ms",
+                       "source":  "Slideshow/Assets/slideshowNative.js imageItemDurationMs:4e3"
+                   },
+                   {
+                       "name":  "slideshow zoom-in weight",
+                       "group":  "slideshow",
+                       "value":  0.33,
+                       "source":  "slideshowNative.js animationSelectorOptions"
+                   },
+                   {
+                       "name":  "slideshow zoom-out weight",
+                       "group":  "slideshow",
+                       "value":  0.33,
+                       "source":  "slideshowNative.js animationSelectorOptions"
+                   },
+                   {
+                       "name":  "slideshow pan-left weight",
+                       "group":  "slideshow",
+                       "value":  0.17,
+                       "source":  "slideshowNative.js animationSelectorOptions"
+                   },
+                   {
+                       "name":  "slideshow pan-right weight",
+                       "group":  "slideshow",
+                       "value":  0.17,
+                       "source":  "slideshowNative.js animationSelectorOptions"
+                   },
+                   {
+                       "name":  "slideshow crossfade",
+                       "group":  "slideshow",
+                       "value":  600,
+                       "unit":  "ms",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "delete asks first",
+                       "group":  "settings",
+                       "value":  true,
+                       "source":  "resources.pri \u0027Ask for permission to delete photos\u0027"
+                   },
+                   {
+                       "name":  "resize max side",
+                       "group":  "resize",
+                       "value":  16384,
+                       "unit":  "px",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "default jpeg quality",
+                       "group":  "resize",
+                       "value":  90,
+                       "unit":  "%",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "top bar height",
+                       "group":  "layout",
+                       "value":  48,
+                       "unit":  "px",
+                       "source":  "installed Photos window captured 2026-11-23 (checks/photos-live/restored.png)"
+                   },
+                   {
+                       "name":  "bottom bar height",
+                       "group":  "layout",
+                       "value":  32,
+                       "unit":  "px",
+                       "source":  "checks/photos-live/restored.png"
+                   },
+                   {
+                       "name":  "zoom slider track",
+                       "group":  "layout",
+                       "value":  4,
+                       "unit":  "px",
+                       "source":  "checks/photos-live/zoombar-x4.png"
+                   },
+                   {
+                       "name":  "zoom slider thumb diameter",
+                       "group":  "layout",
+                       "value":  20,
+                       "unit":  "px",
+                       "source":  "checks/photos-live/zoombar-x4.png"
+                   },
+                   {
+                       "name":  "magnified pixels shown whole",
+                       "group":  "zoom",
+                       "value":  true,
+                       "source":  "checks/photos-live/pixel-zoomed.png (16x16 picture at 3450%)"
+                   },
+                   {
+                       "name":  "whole pixels from",
+                       "group":  "zoom",
+                       "value":  2,
+                       "unit":  "device px per image px",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "zoom ease rate",
+                       "group":  "animation",
+                       "value":  18,
+                       "unit":  "1/s",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "picture crossfade",
+                       "group":  "animation",
+                       "value":  180,
+                       "unit":  "ms",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "window corner radius",
+                       "group":  "layout",
+                       "value":  8,
+                       "unit":  "px",
+                       "source":  "checks/photos-live/corner-x4.png"
+                   },
+                   {
+                       "name":  "previous/next hover strip width",
+                       "group":  "navigation",
+                       "value":  94,
+                       "unit":  "px",
+                       "source":  "UI Automation: RepeatButton frames 94 px wide, full picture height"
+                   },
+                   {
+                       "name":  "previous/next tab size",
+                       "group":  "navigation",
+                       "value":  "20x48",
+                       "unit":  "px",
+                       "source":  "NavigationControl.xbf floats 20 and 48 (NavigationButtonWidth/Height)"
+                   },
+                   {
+                       "name":  "previous/next pressed scale",
+                       "group":  "navigation",
+                       "value":  0.875,
+                       "source":  "NavigationControl.xbf float 0.875 at offset 4174 (NavigationButtonScalePressed)"
+                   },
+                   {
+                       "name":  "previous/next fade",
+                       "group":  "navigation",
+                       "value":  200,
+                       "unit":  "ms",
+                       "source":  "NavigationControl.xbf 0:0:0.2"
+                   },
+                   {
+                       "name":  "previous/next hide delay",
+                       "group":  "navigation",
+                       "value":  500,
+                       "unit":  "ms",
+                       "source":  "NavigationControl.xbf 0:0:0.5"
+                   },
+                   {
+                       "name":  "previous/next hold repeat",
+                       "group":  "navigation",
+                       "value":  "400 ms then every 150 ms",
+                       "estimated":  true
+                   },
+                   {
+                       "name":  "picture swap on next",
+                       "group":  "navigation",
+                       "value":  "instant in Photos (no crossfade seen 53 ms apart)",
+                       "source":  "checks/navtabs/press frames f141-f142"
+                   }
+               ]
+}
