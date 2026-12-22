@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds one tool for this runner's system into out/<tool>-<os>/ (bin/ + licenses/).
 #   bash .github/scripts/build.sh <pdfcraft|wordcraft|deckcraft|imgv|localm> <macos|linux>
-# macOS: aarch64 + x86_64 built on one Apple-silicon runner and joined into a universal binary.
+# macOS: aarch64 + x86_64 built on one Apple-silicon runner (macos-latest) and joined into a universal binary.
 set -euo pipefail
 
 tool=$1

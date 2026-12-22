@@ -20,7 +20,7 @@ env:
 jobs:
   build:
     name: ${{ matrix.tool }} (${{ matrix.os }})
-    runs-on: ${{ matrix.os == 'macos' && 'macos-14' || 'ubuntu-22.04' }}
+    runs-on: ${{ matrix.os == 'macos' && 'macos-latest' || 'ubuntu-22.04' }}
     timeout-minutes: 240
     strategy:
       fail-fast: false
@@ -28,7 +28,9 @@ jobs:
         os: [macos, linux]
         tool: [pdfcraft, wordcraft, deckcraft, imgv, localm]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Linux packages
         if: matrix.os == 'linux'
@@ -48,7 +50,7 @@ jobs:
 
       - name: Cargo download cache
         if: matrix.tool != 'localm'
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.cargo/registry/index
@@ -60,7 +62,7 @@ jobs:
       - name: Build
         run: bash .github/scripts/build.sh ${{ matrix.tool }} ${{ matrix.os }}
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.tool }}-${{ matrix.os }}
           path: out/${{ matrix.tool }}-${{ matrix.os }}.tar.gz
@@ -71,7 +73,7 @@ jobs:
     needs: build
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: parts
           merge-multiple: true
@@ -91,12 +93,12 @@ jobs:
             echo "$name:"; ls -l "$name/bin"
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: helpers-macos-universal
           path: helpers-macos-universal.tar.gz
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: helpers-linux-x86_64
           path: helpers-linux-x86_64.tar.gz
@@ -109,7 +111,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           pattern: helpers-*
           merge-multiple: true
