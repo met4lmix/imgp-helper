@@ -63,7 +63,7 @@ pub fn run(target: Option<PathBuf>, screenshot: Option<PathBuf>, live: bool) -> 
     #[cfg(target_os = "macos")]
     if screenshot.is_some() {
         opts.event_loop_builder = Some(Box::new(|b| {
-            use eframe::winit::platform::macos::EventLoopBuilderExtMacOS;
+            use winit::platform::macos::EventLoopBuilderExtMacOS;
             b.with_activate_ignoring_other_apps(false);
         }));
     }
